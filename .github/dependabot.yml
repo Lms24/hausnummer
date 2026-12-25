@@ -7,3 +7,7 @@ updates:
     groups:
       dependencies:
         patterns: ['*']
+    ignore:
+      # @sveltejs/kit only supports typescript ^6 as a peer; revisit when it allows 7.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
