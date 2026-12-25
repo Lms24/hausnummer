@@ -12,7 +12,7 @@
 	<h2>Verantwortlicher</h2>
 	<p>
 		Lukas Stracke, 1220 Wien<br />
-		E-Mail: <a href="mailto:lukas@stracke.at">lukas@stracke.at</a>
+		E-Mail: <a href="mailto:lukas@stracke.co.at">lukas@stracke.co.at</a>
 	</p>
 
 	<h2>Eure Eingaben</h2>

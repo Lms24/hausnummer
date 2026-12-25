@@ -8,7 +8,7 @@
     Medieninhaber und Betreiber:<br />
     Lukas Stracke <br />
     1220 Wien <br />
-    <a href="mailto:lukas@stracke.at">lukas@stracke.at</a> <br />
+    <a href="mailto:lukas@stracke.co.at">lukas@stracke.co.at</a> <br />
     <a href="https://stracke.tech">stracke.tech</a>
   </p>
 

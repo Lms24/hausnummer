@@ -12,5 +12,7 @@
 		{ "pattern": "www.hausnummer.at", "custom_domain": true }
 	],
 	"workers_dev": false,
-	"preview_urls": false
+	"preview_urls": false,
+	// Required by `wrangler preview`, the deploy command Workers Builds runs for PR branches.
+	"previews": {}
 }
